@@ -1,8 +1,8 @@
 h1{
-    color: red;
+    /* color: red; */
     background-color: rgba(100, 100, 100, 0.5);
 }
 h2{
-    color: #ff000080;
+    /* color: #ff000080; */
     background-color: hsla(240, 50%, 50%, 1)
 }

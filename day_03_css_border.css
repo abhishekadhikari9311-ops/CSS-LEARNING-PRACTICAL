@@ -1,0 +1,11 @@
+div.border{
+border: thick solid black;
+background-color: green;
+}
+
+p.border{
+border: medium double blue;
+background-color: hsl(62, 61%, 50%);
+border-bottom: 5px dotted green;
+border-radius: 50px;
+}
