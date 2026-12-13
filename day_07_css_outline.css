@@ -1,0 +1,10 @@
+div.outline-style{
+   outline-style: double;
+   outline-width: 25px;
+   outline-color: red;
+   outline-offset: 35px;
+}
+p.outline-style{
+ outline-offset: 5px;
+ outline: 25px dotted blue;
+}
