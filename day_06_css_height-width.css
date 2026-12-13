@@ -1,0 +1,15 @@
+div.height-width{
+background-color: blue;
+border: 5px solid red;
+height: 250px;
+width: 60%;
+margin: auto;
+}
+p.height-width{
+background-color: purple;
+border: 5px dotted red;
+height: inherit;
+text-align: center;
+width: inherit ;
+margin: auto;
+}
