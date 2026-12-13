@@ -1,0 +1,22 @@
+.container{
+background-color: rgb(255 0 0);
+opacity: 0.85;
+border: 5px solid blue;
+}
+p{
+    font-size: 75px;
+    background-color: gray;
+}
+h3{
+        background-image: url("images/cat.jpg");
+        height: 320px;
+        background-repeat: no-repeat;
+      background-position: left  ;
+          background-size: 100% 100%
+}
+body{
+    background-image: url("images/red_car.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
