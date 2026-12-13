@@ -1,0 +1,10 @@
+div.padding{
+background-color: red;
+border: 5px solid black;
+padding: 15px;
+}
+p.padding{
+    background-color: aqua;
+    border: 5pt dotted green;
+    padding: 15px;
+}
