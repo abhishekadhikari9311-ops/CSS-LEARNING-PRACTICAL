@@ -1,0 +1,34 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+div.margins{
+border: 2px solid red;
+background-color: purple;
+margin: 25px;
+}
+p.margins{
+    font-size: 40px;
+    border: 2px solid blue;
+    background-color: yellow;
+    margin: inherit;
+}
+div.margins-b{
+    margin-top: 50px;
+    border:2px solid yellow ;
+    background-color: greenyellow;
+    font-size: xx-large;
+}
+div.margin-auto{
+ border:2px solid red;
+ margin: auto;
+width: 60%;
+}
+p.margin-auto{
+border:2px solid red ;
+background-color: yellow;
+width: 60%;
+margin: auto;
+text-align: center;
+}
