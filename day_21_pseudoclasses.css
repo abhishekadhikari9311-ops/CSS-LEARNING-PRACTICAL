@@ -1,0 +1,27 @@
+div.pseudo-classes{
+border: 2px solid red;background-color: yellow;
+}
+/* div.pseudo-classes a:link{
+background-color: yellow;
+} */
+div.pseudo-classes a:visited{
+background-color: red;
+}
+div.pseudo-classes a:hover{
+background-color: yellowgreen;
+}
+div.pseudo-classes a:active{
+background-color: black;
+}
+div.pseudo-classes:hover{
+    background-color: aquamarine;
+}
+div.pseudo-classes span{
+    display: none;
+}
+div.pseudo-classes:hover span{
+    display: inline;
+}
+div.pseudo-classes q:lang(yeah){
+quotes: "+++" "------------";
+}

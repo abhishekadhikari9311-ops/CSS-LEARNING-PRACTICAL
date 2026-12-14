@@ -10,3 +10,8 @@ div.align img{
     height: 240px;
     float:left;
 }
+div.align::after{
+    content: "";
+    clear: both;
+    display: block;
+}
