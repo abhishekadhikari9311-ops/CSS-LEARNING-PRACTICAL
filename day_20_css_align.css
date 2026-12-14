@@ -1,0 +1,12 @@
+div.align{
+border:2px solid red ;
+width: 60%;
+margin: auto;
+text-align: center;
+}
+
+div.align img{
+    width: 60%;
+    height: 240px;
+    float:left;
+}
