@@ -1,0 +1,21 @@
+div.z-index{
+background-color: blueviolet;
+width: 75%;
+height: 210px;
+position: relative;
+}
+.box{
+    width: 60%;
+    height: 65px;
+}
+ .item-1{
+background-color: yellowgreen;
+position: absolute;z-index: 5;
+}
+.item-2{
+background-color: purple;position: absolute;
+z-index: 10;
+}
+.item-3{
+background-color: brown;position: absolute;z-index: 8;
+}
