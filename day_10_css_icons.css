@@ -1,0 +1,12 @@
+div.icons{
+height: 275px;
+background-color: red;
+}
+div.fontawesome{
+background-color: yellowgreen;
+height: 60%;
+}
+div.icons .fontawesome i {
+    font-size: 80px;
+    color: blue;
+}
