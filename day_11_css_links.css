@@ -1,0 +1,20 @@
+div.links{
+height: 50px;
+width: 40%;
+margin: auto;
+}
+div.links a.links{
+background-color: red;
+}
+ div.links a:link{
+color: aqua;
+}
+div.links a:visited{
+background-color: yellow;
+}
+div.links a:hover{
+background-color: gray;
+}
+div.links a:active{
+cursor: move;
+}
