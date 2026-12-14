@@ -1,0 +1,16 @@
+div.pseudo-elements{
+
+}
+p.pseudo-elements::first-letter{
+font-size: 25px;
+color: red;
+}
+p.pseudo-elements{
+    font-size: 16px;
+}
+p.pseudo-elements::first-line{
+    background-color: aqua;
+}
+p.pseudo-elements::selection{
+    background-color: red;
+}
