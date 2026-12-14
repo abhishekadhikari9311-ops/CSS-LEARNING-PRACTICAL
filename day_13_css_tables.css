@@ -1,0 +1,36 @@
+div.tables{
+    background-color: aqua;
+    overflow-x: auto;
+}
+table,td,th{
+    border: 2px solid black;
+    border-collapse: collapse;
+    width: 100%;
+}
+td,th{
+    padding: 10px;
+    text-align: right;
+    vertical-align: bottom;
+  }
+  th{
+    height: 90px;
+    text-align: left;
+  }
+div.tables table tr th#th{
+    text-align: right;
+}  
+td{
+    height: 90px;
+}
+tr{
+    border-bottom: 5px dotted blue;
+}
+tr:hover{
+    background-color: gray;
+}
+tr:nth-child(odd){
+    background-color: red;
+}
+table{
+    background-color: purple;
+}
