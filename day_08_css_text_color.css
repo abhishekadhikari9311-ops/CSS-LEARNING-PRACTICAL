@@ -12,7 +12,7 @@ direction: rtl;
 unicode-bidi: bidi-override;
 }
 p.text-color{
-    background-color: inherit;
+    /* background-color: inherit; */
     height: inherit;
     direction: rtl;
 unicode-bidi: bidi-override;
@@ -24,23 +24,23 @@ text-decoration: line-through red dotted 20px;
 font-size: 65px;
 }
 p.text-decoration{
-background-color: brown;
+/* background-color: brown; */
 height: 60%;
 text-decoration-line: underline;
 }
 
 p.text-transform{
-background-color: wheat;
+/* background-color: wheat; */
 text-transform: uppercase;
 }
 p.text-spacing{
-    background-color: blueviolet;
+    /* background-color: blueviolet; */
     text-indent: 140px;
     letter-spacing: 25px;
     line-height: 120px;
     word-spacing: 35px;
 }
 p.text-shadow{
-    background-color: aquamarine;
+    /* background-color: aquamarine; */
     text-shadow: 5px 10px 5px red,3px 14px 17px blue ;
 }

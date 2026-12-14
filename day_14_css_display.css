@@ -1,0 +1,19 @@
+div.display{
+
+border: 2px solid red;
+}
+p.display1{
+display: inline;
+border: 2px solid red;
+
+}
+p.display2{
+    background-color: red;
+}
+ p.display2 a{
+display: none;
+background-color: white;
+}
+div.display p.display2:hover ~ p.display1 a {
+    display: inline;
+}

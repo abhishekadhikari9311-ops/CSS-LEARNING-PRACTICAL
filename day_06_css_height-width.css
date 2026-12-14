@@ -6,7 +6,7 @@ width: 60%;
 margin: auto;
 }
 p.height-width{
-background-color: purple;
+/* background-color: purple; */
 border: 5px dotted red;
 height: inherit;
 text-align: center;

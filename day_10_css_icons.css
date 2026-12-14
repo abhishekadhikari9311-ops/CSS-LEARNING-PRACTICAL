@@ -1,9 +1,9 @@
 div.icons{
 height: 275px;
-background-color: red;
+/* background-color: red; */
 }
 div.fontawesome{
-background-color: yellowgreen;
+/* background-color: yellowgreen; */
 height: 60%;
 }
 div.icons .fontawesome i {

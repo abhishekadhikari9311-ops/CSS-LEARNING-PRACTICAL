@@ -11,7 +11,7 @@ margin: 25px;
 p.margins{
     font-size: 40px;
     border: 2px solid blue;
-    background-color: yellow;
+    /* background-color: yellow; */
     margin: inherit;
 }
 div.margins-b{
