@@ -1,0 +1,28 @@
+div.position{
+border: 5px solid red;
+height: 1055px;
+position: relative;
+}
+div.box{
+border: 2px solid black;
+width: 10%;
+height: 55px;
+}
+ .item-1{
+background-color: blue;
+position: sticky;
+left: 380px;
+top: 150px;
+}
+ .item-2{
+background-color: pink; 
+}
+ .item-3{
+background-color: tomato;
+}
+.item-4{
+background-color: purple;
+}
+ .item-5{
+background-color: skyblue;
+}
