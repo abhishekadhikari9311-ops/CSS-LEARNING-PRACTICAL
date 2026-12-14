@@ -1,0 +1,19 @@
+div.fonts{
+font-family: "Bitcount Grid Double", system-ui;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+  font-variation-settings:
+    "slnt" 0,
+    "CRSV" 0.5,
+    "ELSH" 0,
+    "ELXP" 0;
+}
+
+p.fonts{
+background-color: antiquewhite;
+
+}
+p.fonts1{
+background-color: azure;
+}
