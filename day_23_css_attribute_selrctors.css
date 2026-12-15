@@ -1,0 +1,8 @@
+div.attribute-selectors{
+border: 2px solid red;
+background-color: skyblue;
+height: 35px;
+}
+div.attribute-selectors [title*="google"]{
+    background-color: red;
+}
